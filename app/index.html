@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inria+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+    <title>Chef en Casa by Ivan Gomez</title>
+</head>
+
+<body>
+
+    <div data-vista="home" id="home">
+
+        <header>
+            <img src="imagenes/logo.svg" alt="Logo Chef en Casa">
+
+            <h1>Recetas</h1>
+
+            <p id="homeBorrar"><img src="imagenes/borrar.svg"></p>
+
+
+            <p id="atrasBorrarTotal"><img src="imagenes/back.svg" alt=""></p>
+
+        </header>
+
+        <div id="recetas">
+
+            <div class="sinTarjeta">
+                <h2>No tienes recetas todavia</h2>
+            </div>
+
+
+
+
+
+        </div>
+
+
+
+        <div class="agregar">
+            <img id="abrir" src="imagenes/add.svg">
+        </div>
+
+        <div id="borrarTodo">
+            <p>Borrar todas las recetas</p>
+        </div>
+
+        <br>
+
+        <div id="iconInfo">
+            <img src="imagenes/info.svg">
+        </div>
+
+    </div>
+
+    <div data-vista="subir" id="subir">
+        <header>
+            <p id="atrasSubirParte1" class="itemAtras"><img src="imagenes/back.svg"></p>
+            <h2>Agregar receta</h2>
+            <div class="invisible"></div>
+        </header>
+
+        <form>
+            <label>Nombre de receta</label>
+            <input id="nombreReceta" type="text" value="" placeholder="Budin de vainilla..." required>
+            <label>Tiempo estimado</label>
+            <input id="numeroTiempoReceta" type="number" value="" placeholder="2..." required>
+            <select id="tiempoReceta" name="tiempoReceta">
+                <option value="Segundos">Segundos</option>
+                <option value="Minutos">Minutos</option>
+                <option value="Horas">Horas</option>
+            </select>
+
+            <input id="siguienteSubirParte1" class="botones submit" type="submit" value="Siguiente">
+        </form>
+
+    </div>
+
+    <div data-vista="subirP2" id="subirP2">
+        <header>
+            <p id="atrasSubirParte2" class="itemAtras"><img src="imagenes/back.svg"></p>
+            <h2>Agregar receta</h2>
+            <div class="invisible"></div>
+        </header>
+
+        <form id="ingrediente">
+            <label>Ingredientes</label>
+            <textarea id="ingredientesReceta" cols="30" rows="10" required></textarea>
+
+
+            <br>
+
+            <input id="siguienteSubirParte2" class="botones  submit" type="submit" value="Siguiente">
+
+        </form>
+
+
+
+
+    </div>
+
+    <div data-vista="subirP3" id="subirP3">
+        <header>
+            <p id="atrasSubirParte3" class="itemAtras"><img src="imagenes/back.svg"></p>
+            <h2>Agregar receta</h2>
+            <div class="invisible"></div>
+        </header>
+
+        <form>
+            <label>Nombre del autor</label>
+            <input id="autorReceta" type="text" value="" placeholder="La nona..." required>
+            <label>Preparacion</label>
+            <textarea id="preparacionReceta" cols="30" rows="10" required></textarea>
+            <br>
+            <input id="finalizarSubir" class="botones submit" type="submit" value="Finalizar">
+        </form>
+
+
+    </div>
+
+    <div id="recetasTotales">
+
+        <div data-vista="receta" id="receta" class="receta">
+    
+            <header>
+                <p class="itemAtras"><img src="imagenes/back.svg"></p>
+                <p class="itemAtras"><img src="imagenes/edit.svg"></p>
+            </header>
+    
+            <h2>Pizza Vegetariana</h2>
+    
+            <div class="datos" class="tiempo">
+                <p>Tiempo estimado</p><img src="imagenes/time.svg" alt="">
+            </div>
+    
+            <div class="datos">
+                <h3>Ingredientes</h3>
+                <ul>
+                    <li>2 papas</li>
+                    <li>2 papas</li>
+                    <li>2 papas</li>
+                    <li>2 papas</li>
+                    <li>2 papas</li>
+                </ul>
+            </div>
+    
+            <div class="datos">
+                <h3>Preparacion</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam, officia ut, modi beatae doloremque nobis
+                    numquam magnam fugiat exercitationem qui, eos illo facilis aperiam unde tenetur molestias deserunt nam.
+                    Quisquam nisi optio dolore velit vel ipsum tempore. Perspiciatis, nulla exercitationem itaque
+                    accusantium architecto debitis, molestiae optio temporibus maiores nam praesentium autem explicabo
+                    voluptates vitae, harum tenetur vero aliquam eius vel sequi odio qui! Totam ratione optio, repellat vero
+                    et quisquam, adipisci consequuntur aspernatur beatae fugiat quod sapiente eveniet distinctio ab
+                    repudiandae doloremque. Fuga, saepe. Possimus accusamus fuga aut ullam facere, pariatur assumenda labore
+                    suscipit beatae sit corrupti. Minima, exercitationem aliquam.</p>
+            </div>
+    
+            <div class="datos">
+                <p>Receta de la nona</p><img src="imagenes/autor.svg" alt="">
+            </div>
+    
+        </div>
+    
+        <div id="creador"></div>
+
+    </div>
+
+    <div data-vista="info" id="info" class="info">
+
+        <header>
+            <p class="itemAtrasInfo"><img src="imagenes/back.svg"></p>
+        </header>
+
+        <h2>Sobre mi</h2>
+
+        <div class="datos">
+            <img src="imagenes/foto.jpg">
+        </div>
+        <div class="datos">
+            <p><b>Alumno:</b> Iván Gómez</p>
+        </div>
+        <div class="datos">
+            <p><b>Comision:</b> DMM3EV</p>
+        </div>
+        <div class="datos">
+            <p><b>Materia:</b> Diseño y Programación Web I</p>
+        </div>
+        <div class="datos">
+            <p><b>Docente:</b> Omar Toyos</p>
+        </div>
+        <div class="datos">
+            <p><b>Año:</b> 2023</p>
+        </div>
+
+
+    </div>
+
+
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>
+
+        $("#iconInfo").on("click", function () {
+            $("[data-vista]").css("display", "none");
+            $("[data-vista='info'").css("display", "block");
+        })
+
+        $(".itemAtrasInfo").on("click", function () {
+            $("[data-vista]").css("display", "none");
+            $("[data-vista='home'").css("display", "block");
+        })
+
+
+        // ACCIONES PARA LA PANTALLA HOME.
+
+        var conRecetas;
+
+        $("#abrir").on("click", function () {
+            $("[data-vista]").css("display", "none");
+            $("[data-vista='subir'").css("display", "block");
+        })
+
+        $("#homeBorrar").on("click", function () {
+            $("#homeBorrar").css("display", "none");
+            $("#atrasBorrarTotal").css("display", "block");
+            $(".itemVinculo").css("display", "none");
+            $(".itemBorrar").css("display", "block");
+            $(".agregar").css("display", "none");
+            $("#borrarTodo").css("display", "flex");
+        })
+
+        $("#atrasBorrarTotal").on("click", function () {
+            $("#homeBorrar").css("display", "block");
+            $("#atrasBorrarTotal").css("display", "none");
+            $(".itemVinculo").css("display", "block");
+            $(".itemBorrar").css("display", "none");
+            $(".agregar").css("display", "block");
+            $("#borrarTodo").css("display", "none");
+        })
+
+        //ABRIR ALGUNA RECETA
+
+        $(document).on('click', '.itemVinculo', function () {
+            var valorElemento = '#' + $(this).parent().find('button').val();
+            console.log(valorElemento);
+            $(valorElemento).css("display", "block");
+            $("[data-vista='home']").css("display", "none");
+        })
+
+        //VOLVER ATRAS RECETA
+
+        $(document).on('click', '.receta .itemAtras', function () {
+            $("[data-vista='home']").css("display", "block");
+            $("[data-vista='receta']").css("display", "none");
+        })
+
+        //BOTON PARA BORRAR UNA RECETA.
+
+        $(document).on('click', '.itemBorrar', function () {
+
+            if (confirm('¿Estas seguro?')) {
+                var valorElemento = '#' + $(this).parent().find('button').val();
+                $("#recetasTotales " + valorElemento).remove();
+                $(this).parent().remove();
+                guardarDatos();
+            }
+
+            conRecetas = $(".tarjeta").length;
+
+            if (conRecetas == 0) {
+                $(".sinTarjeta").css("display", "flex");
+            }
+
+        });
+
+        //BOTON PARA BORRAR TODAS LAS RECETAS
+
+        $(document).on('click', '#borrarTodo', function () {
+
+            conRecetas = $(".tarjeta").length;
+
+            if (conRecetas == 0) {
+                alert('No tienes recetas para borrar.')
+            } else {
+                if (confirm('¿Estas seguro?')) {
+                    $(".tarjeta").remove();
+                    $(".receta").remove();
+                    localStorage.clear();
+                    guardarDatos();
+                }
+
+                conRecetas = $(".tarjeta").length;
+
+                if (conRecetas == 0) {
+                    $(".sinTarjeta").css("display", "flex");
+                }
+
+            }
+
+
+
+        });
+
+
+
+
+        // ACCIONES PARA LA PANTALLA SUBIR.
+
+        $('[data-vista="subir"] form').on("submit", function () {
+
+            $("[data-vista]").css("display", "none");
+            $("[data-vista='subirP2'").css("display", "block");
+
+            return false;
+
+        })
+        $("#atrasSubirParte1").on("click", function () {
+            $('[data-vista="subirP3"] form')[0].reset();
+            $('[data-vista="subirP2"] form')[0].reset();
+            $('[data-vista="subir"] form')[0].reset();
+
+            $("[data-vista]").css("display", "none");
+            $("[data-vista='home'").css("display", "block");
+        })
+
+
+
+        // ACCIONES PARA LA PANTALLA 2 DE SUBIR.
+
+        $('[data-vista="subirP2"] form').on("submit", function () {
+            $("[data-vista]").css("display", "none");
+            $("[data-vista='subirP3'").css("display", "block");
+
+            return false;
+        })
+        $("#atrasSubirParte2").on("click", function () {
+            $("[data-vista]").css("display", "none");
+            $("[data-vista='subir'").css("display", "block");
+        })
+
+
+        // var recetas = [];
+
+
+
+        function agregarReceta(nombre, tiempo, ingrediente, autor, preparacion) {
+            var receta = {
+                nombre: nombre,
+                tiempo: tiempo,
+                ingrediente: ingrediente,
+                autor: autor,
+                preparacion: preparacion
+            };
+            arrayRecetas.push(receta);
+        }
+
+
+
+        // ACCIONES PARA LA ULTIMA PANTALLA DE SUBIR.
+
+        $('[data-vista="subirP3"] form').on("submit", function () {
+          
+            contador = localStorage.getItem("cantidadRecetas");
+            numeroDeRecetas = localStorage.getItem("numeroDeRecetas");
+
+
+            if (contador === null) {
+                contador = 0;
+            }
+
+            contador++;
+            numeroDeRecetas = "receta" + contador;
+
+            localStorage.setItem("cantidadRecetas", contador);
+            localStorage.setItem("numeroRecetas", numeroDeRecetas);
+
+            var nombreReceta = $("#nombreReceta").val();
+            var numTiempo = $("#numeroTiempoReceta").val();
+            var canTiempo = $("select[name='tiempoReceta']").val();
+            var tiempoTotalReceta = numTiempo + " " + canTiempo;
+            var ingredientesReceta = $("#ingredientesReceta").val();
+            var autorReceta = $("#autorReceta").val();
+            var preparacionReceta = $("#preparacionReceta").val();
+
+
+            
+            var contadorArray = contador - 1;
+
+
+
+
+
+
+
+
+
+
+            //CREAR TARJETA DE RECETA PARA HOME.
+
+
+
+            $("#recetas").append(`
+            <div class="tarjeta">
+
+                <h2>` + nombreReceta + `</h2>
+                <p>` + autorReceta + `</p>
+
+                <p class="itemVinculo">Ver receta</p>
+
+                <button class="invisible" value="` + numeroDeRecetas + `"></button>
+
+                <p class="itemBorrar"><img src="imagenes/borrar.svg"></p>
+
+            </div>`)
+
+
+            //AGREGAR LA RECETA
+
+            $(`<div data-vista="receta" id="` + numeroDeRecetas + `" class="receta">
+
+                <header>
+                    <p class="itemAtras"><img src="imagenes/back.svg"></p>
+                </header>
+
+                <h2>`+ nombreReceta + `</h2>
+
+                <div class="datos tiempo">
+                    <p>Tiempo estimado `+ tiempoTotalReceta + `</p><img src="imagenes/time.svg" alt="">
+                </div>
+
+                <div class="datos">
+                    <h3>Ingredientes</h3>
+                    <p>`+ ingredientesReceta + `</p>
+                </div>
+
+                <div class="datos">
+                    <h3>Preparacion</h3>
+                    <p>` + preparacionReceta + `</p>
+                </div>
+
+                <div class="datos">
+                    <p>Receta de `+ autorReceta + `</p><img src="imagenes/autor.svg" alt="">
+                </div>
+
+            </div>
+        `).insertBefore('#creador');
+
+
+
+
+            //SACAR TARJETA POR DEFAULT.
+
+            conRecetas = $(".tarjeta").length;
+
+            if (conRecetas => 1) {
+                $(".sinTarjeta").css("display", "none");
+            }
+
+
+
+
+            $('[data-vista="subirP3"] form')[0].reset();
+            $('[data-vista="subirP2"] form')[0].reset();
+            $('[data-vista="subir"] form')[0].reset();
+
+            $("[data-vista]").css("display", "none");
+            $("[data-vista='home'").css("display", "block");
+
+
+            guardarDatos();
+
+            return false;
+
+        })
+
+
+        $("#atrasSubirParte3").on("click", function () {
+            $("[data-vista]").css("display", "none");
+            $("[data-vista='subirP2'").css("display", "block");
+        })
+
+        function guardarDatos() {
+            let tarjetas = $("#recetas").html();
+            let recetas = $("#recetasTotales").html();
+            localStorage.setItem("tarjetas", tarjetas);
+            localStorage.setItem("recetas", recetas);
+        }
+
+        function inicio() {
+            $("[data-vista]").css("display", "none");
+            $("[data-vista='home'").css("display", "block");
+            $("#homeBorrar").css("display", "block");
+            $("#atrasBorrarTotal").css("display", "none");
+            $(".itemVinculo").css("display", "block");
+            $(".itemBorrar").css("display", "none");
+            $(".agregar").css("display", "block");
+            $("#borrarTodo").css("display", "none");
+
+        }
+
+        
+
+        
+        $(function () {
+
+
+            let tarjetasGuardadas = localStorage.getItem("tarjetas");
+            let recetasGuardadas = localStorage.getItem("recetas");
+
+            if (tarjetasGuardadas != null) {
+                $("#recetas").html(tarjetasGuardadas)
+                $("#recetasTotales").html(recetasGuardadas)
+            }
+            inicio();
+
+            let conRecetas = $(".tarjeta").length;
+
+            if (conRecetas == 0) {
+                $(".sinTarjeta").css("display", "flex");
+            }
+
+            
+        })
+
+
+
+    </script>
+
+
+
+</body>
+
+</html>

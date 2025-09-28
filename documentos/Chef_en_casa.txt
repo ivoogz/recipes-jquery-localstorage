@@ -1,0 +1,1 @@
+Chef en casa es una web app que te permite guardar tus recetas. Agrega tu receta especificando cada detalle y podes borrar cualquier receta que hayas agregado.
